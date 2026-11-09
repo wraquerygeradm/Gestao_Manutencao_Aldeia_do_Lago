@@ -121,4 +121,4 @@ Para mais detalhes sobre o uso de cada componente e a lógica de negócio, consu
 
 --- 
 
-**Desenvolvido por Manus AI**
+**Desenvolvido por Wr.Aquery com Manus AI**
